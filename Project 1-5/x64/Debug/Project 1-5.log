@@ -1,0 +1,33 @@
+﻿  Project 1-5.cpp
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(90,26): error C3861: 'WinnerName': identifier not found
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(90,12): error C2593: 'operator =' is ambiguous
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(1453,32):
+      could be 'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator =(const _Elem)'
+          with
+          [
+              _Elem=char
+          ]
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(1445,32):
+      or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator =(const _Elem *const )'
+          with
+          [
+              _Elem=char
+          ]
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(1394,32):
+      or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator =(const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &)'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(1345,32):
+      or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator =(std::initializer_list<_Elem>)'
+          with
+          [
+              _Elem=char
+          ]
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(1224,32):
+      or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator =(std::basic_string<char,std::char_traits<char>,std::allocator<char>> &&) noexcept(<expr>)'
+      C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(90,12):
+      while trying to match the argument list '(std::string, <error type>)'
+  
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(150,29): error C2062: type 'short' unexpected
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(166,4): error C2065: 'computerWinTimes': undeclared identifier
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(169,4): error C2065: 'DrawTimes': undeclared identifier
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(173,56): error C2065: 'computerWinTimes': undeclared identifier
+C:\Users\Mohamed hizan\Documents\2\Project 1-5\Project 1-5\Project 1-5.cpp(173,74): error C2065: 'DrawTimes': undeclared identifier
